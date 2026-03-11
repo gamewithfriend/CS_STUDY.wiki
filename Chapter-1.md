@@ -26,6 +26,13 @@
 </details>
 
 <details>
+  <summary>민주 3) ... </summary>
+
+- 답변: 여기에 답변 내용을 정리합니다.
+
+</details>
+
+<details>
   <summary>해민 1) ... </summary>
 
 - 답변: 여기에 답변 내용을 정리합니다.
@@ -34,6 +41,13 @@
 
 <details>
   <summary>해민 2) ... </summary>
+
+- 답변: 여기에 답변 내용을 정리합니다.
+
+</details>
+
+<details>
+  <summary>해민 3) ... </summary>
 
 - 답변: 여기에 답변 내용을 정리합니다.
 
@@ -54,6 +68,13 @@
 </details>
 
 <details>
+  <summary>재완 3) ... </summary>
+
+- 답변: 여기에 답변 내용을 정리합니다.
+
+</details>
+
+<details>
   <summary>태형 1) ... </summary>
 
 - 답변: 여기에 답변 내용을 정리합니다.
@@ -62,6 +83,13 @@
 
 <details>
   <summary>태형 2) ... </summary>
+
+- 답변: 여기에 답변 내용을 정리합니다.
+
+</details>
+
+<details>
+  <summary>태형 3) ... </summary>
 
 - 답변: 여기에 답변 내용을 정리합니다.
 

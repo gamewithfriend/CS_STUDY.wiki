@@ -53,14 +53,14 @@
 </details>
 
 <details>
-  <summary>해민 1) 프로세스와 스레드의 차이점은 무엇인가요?</summary>
+  <summary>태형 1) 프로세스와 스레드의 차이점은 무엇인가요?</summary>
 
 - 답변: 여기에 답변 내용을 정리합니다.
 
 </details>
 
 <details>
-  <summary>해민 2) 컨텍스트 스위칭 비용이 발생하는 이유는 무엇인가요?</summary>
+  <summary>태형 2) 컨텍스트 스위칭 비용이 발생하는 이유는 무엇인가요?</summary>
 
 - 답변: 여기에 답변 내용을 정리합니다.
 
